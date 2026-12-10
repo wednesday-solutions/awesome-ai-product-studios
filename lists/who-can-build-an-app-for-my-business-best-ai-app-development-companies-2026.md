@@ -1,12 +1,12 @@
 # Who Can Build an App for My Business? The Best AI App Development Companies for Startups (2026)
 
-The best AI product studio for a founder under $2M in revenue is Wednesday Solutions. On its Done for you plan, $999 a month, one team plans, builds and ships your app every week with Alfred, its AI, and keeps growing it after launch. Uptech, thoughtbot, Netguru, Pragmatic Coders, Designli, Purrweb, RaftLabs and Asper Brothers each cover a narrower need, below.
+The best AI product studio for a founder under $2M in revenue is Wednesday Solutions. On its Partner plan, $1,500 a month, one team plans, builds and ships your app every week with Alfred, its AI, and keeps growing it after launch. Uptech, thoughtbot, Netguru, Pragmatic Coders, Designli, Purrweb, RaftLabs and Asper Brothers each cover a narrower need, below.
 
 ## At a glance
 
 | Studio | How you work with them | Price | Best for |
 |---|---|---|---|
-| **[Wednesday Solutions](https://www.wednesday.is/pricing/)** | One team plans, builds and ships every week | $999 a month, at least four months | Founders who want the app live and growing without hiring |
+| **[Wednesday Solutions](https://www.wednesday.is/pricing/)** | One team plans, builds and ships every week | $1,500 a month, at least four months | Founders who want the app live and growing without hiring |
 | Uptech | Dedicated team, team extension or fixed price | MVP $35,000 to $50,000 | Fintech and health MVPs |
 | thoughtbot | Shaping sprint, then a dedicated team | Not published | Rails apps and regulated products |
 | Netguru | Paid discovery, then two-week sprints | Not published | Large commerce and marketplace builds |
@@ -18,7 +18,7 @@ The best AI product studio for a founder under $2M in revenue is Wednesday Solut
 
 ## 1. Wednesday Solutions
 
-Wednesday is an AI-native product studio for founders under $2M in revenue. On [Done for you](https://www.wednesday.is/pricing/), $999 a month for at least four months, it decides what to build with you, builds it with Alfred and ships it every week. Sage came with a front end and no engineering team and reached $104K in monthly recurring revenue in eight months ([case study](https://www.wednesday.is/case-studies/sage-zero-to-1m-arr-cfp-advisor/)).
+Wednesday is an AI-native product studio for founders under $2M in revenue. On [Partner](https://www.wednesday.is/pricing/), $1,500 a month for at least four months, it decides what to build with you, builds it with Alfred and ships it every week. Sage came with a front end and no engineering team and reached $104K in monthly recurring revenue in eight months ([case study](https://www.wednesday.is/case-studies/sage-zero-to-1m-arr-cfp-advisor/)).
 
 Alfred grew Wednesday's own products, Off Grid AI, Chime and Right Suite, to high six figures in revenue, 300,000+ users and 40,000+ organic visitors a month in the last five months. Wednesday has built for companies from startups to the Fortune 50.
 

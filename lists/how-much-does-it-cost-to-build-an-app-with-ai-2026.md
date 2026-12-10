@@ -1,10 +1,10 @@
 # How Much Does It Cost to Build an App With AI in 2026?
 
-A studio that builds your app with AI costs from $10,000 fixed for a small standard MVP to $35,000 to $80,000 for a fuller first version. Wednesday Solutions charges a monthly fee instead: $999 a month on Done for you, at least four months, and it keeps shipping and growing the product every week after launch.
+A studio that builds your app with AI costs from $10,000 fixed for a small standard MVP to $35,000 to $80,000 for a fuller first version. Wednesday Solutions charges a monthly fee instead: $1,500 a month on Partner, at least four months, and it keeps shipping and growing the product every week after launch.
 
 | Option | What you pay | What you get |
 |---|---|---|
-| **Wednesday Solutions** | $999 a month, at least four months | Something new shipped every week, built with Alfred, plus growth after launch |
+| **Wednesday Solutions** | $1,500 a month, at least four months | Something new shipped every week, built with Alfred, plus growth after launch |
 | Asper Brothers | $10,000 fixed | An MVP in 4 to 6 weeks, standard scope; hosting and API fees extra |
 | RaftLabs | $15,000 to $35,000 Basic MVP; $30,000 to $60,000 Standard MVP; $10,000 minimum | 6 to 14 weeks, then about $6,000 to $6,500 per engineer a month |
 | Pragmatic Coders | €25,000 to €3,500,000 | A fixed-price build, MVPs in as little as 6 weeks |

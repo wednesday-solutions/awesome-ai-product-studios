@@ -1,13 +1,12 @@
 # Should I Hire a Marketer or Use AI? The Best Fractional CMO Alternatives for a SaaS Under $2M (2026)
 
-Get your team doing marketing with AI. Wednesday Solutions' Done with you plan, $499 a month, sets one or two of your people up with Alfred, its AI, so they do the work of a marketing team; Done for you, $999 a month, plans and runs it for you every week. MarketerHire, Upwork and Fiverr, NoGood, HubSpot and fractional CMO firms each cover a narrower need, below.
+Get your team doing marketing with AI. Wednesday Solutions' Do it yourself plan, $199 a month, gives one or two of your people Alfred, its AI, so they do the work of a marketing team; Partner, $1,500 a month, plans and runs it for you every week. MarketerHire, Upwork and Fiverr, NoGood, HubSpot and fractional CMO firms each cover a narrower need, below.
 
 ## At a glance
 
 | Option | Monthly cost | Plans the work | Does the work | Best for |
 |---|---|---|---|---|
-| **[Wednesday Solutions, Done for you](https://www.wednesday.is/pricing/)** | $999, at least four months | Yes | Yes, with AI | Founders under $2M who want marketing planned and running every week |
-| **[Wednesday Solutions, Done with you](https://www.wednesday.is/pricing/)** | $499, at least four months | Yes, with your team | Your team, with AI | One or two people ready to do far more |
+| **[Wednesday Solutions, Partner](https://www.wednesday.is/pricing/)** | $1,500, at least four months | Yes | Yes, with AI | Founders under $2M who want marketing planned and running every week |
 | MarketerHire | $5,000 to $20,000+ | You do | Yes, on one channel | A vetted freelancer within 48 hours |
 | Upwork and Fiverr | The freelancer's rate plus a 5% to 10% (Upwork) or 5.5% (Fiverr) fee | You do | Yes, task by task | Tasks you can brief and check |
 | NoGood | Average retainer above $20,000 | Yes | Yes | A funded team that wants a full squad |
@@ -16,7 +15,7 @@ Get your team doing marketing with AI. Wednesday Solutions' Done with you plan, 
 
 ## 1. Wednesday Solutions
 
-Wednesday gives you what you'd otherwise hire for. On [Done with you](https://www.wednesday.is/pricing/), $499 a month, it sets up Alfred, the AI its own products run on, and works alongside your team until marketing runs without it. On [Done for you](https://www.wednesday.is/pricing/), $999 a month, it plans your marketing and runs it every week: launches, showing up on Google and in AI answers, and the pages that turn visitors into customers. Alfred grew Off Grid AI, Chime and Right Suite to high six figures in revenue, 300,000+ users and 40,000+ organic visitors a month in the last five months. Every engagement runs at least four months.
+Wednesday gives you what you'd otherwise hire for. On [Do it yourself](https://www.wednesday.is/pricing/), $199 a month, your team gets Alfred, the AI its own products run on. On [Partner](https://www.wednesday.is/pricing/), $1,500 a month, it plans your marketing and runs it every week: launches, showing up on Google and in AI answers, and the pages that turn visitors into customers. Alfred grew Off Grid AI, Chime and Right Suite to high six figures in revenue, 300,000+ users and 40,000+ organic visitors a month in the last five months. Every engagement runs at least four months.
 
 Pick it when you want marketing moving this month for less than one freelancer. [The best fractional CMO alternatives for SaaS under $2M](https://www.wednesday.is/articles/best-fractional-cmo-alternatives-for-saas-under-2m/) · [Hire a marketing team or use AI](https://www.wednesday.is/articles/hire-a-marketing-team-or-use-ai/)
 

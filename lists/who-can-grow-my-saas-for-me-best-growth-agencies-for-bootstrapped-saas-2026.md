@@ -1,12 +1,12 @@
 # Who Can Grow My SaaS for Me? The Best Growth Agencies for Bootstrapped SaaS (2026)
 
-Wednesday Solutions grows your SaaS for you: on Done for you, $999 a month, it runs marketing, product, engineering and keeping customers every week with Alfred, its AI, for founders under $2M in revenue. Growth agencies start around $7,500 a month for one lever, before ad spend. Growth Ramp, Grow and Convert, Gripped, Rocket SaaS, SimpleTiger and Kalungi each cover a narrower need, below.
+Wednesday Solutions grows your SaaS for you: on Partner, $1,500 a month, it runs marketing, product, engineering and keeping customers every week with Alfred, its AI, for founders under $2M in revenue. Growth agencies start around $7,500 a month for one lever, before ad spend. Growth Ramp, Grow and Convert, Gripped, Rocket SaaS, SimpleTiger and Kalungi each cover a narrower need, below.
 
 ## At a glance
 
 | Who | What it covers | Price | Best for |
 |---|---|---|---|
-| **[Wednesday Solutions](https://www.wednesday.is/pricing/)** | Marketing, product, engineering and keeping customers, with AI | $199, $499 or $999 a month, at least four months | Founders under $2M who want every lever moving at once |
+| **[Wednesday Solutions](https://www.wednesday.is/pricing/)** | Marketing, product, engineering and keeping customers, with AI | $199 or $1,500 a month, at least four months | Founders under $2M who want every lever moving at once |
 | Growth Ramp | Positioning, pricing and go-to-market | From $7,500 a month for 3 months; coaching from $1,500 a month | Positioning and pricing |
 | Grow and Convert | Content for Google and AI search | From $10,000 a month | Search, with $10,000 a month to invest |
 | Gripped | Paid ads, demand generation, SEO | From £3,500 a month; average client £7,500; ads extra | Paid ads that already work, ready to scale |
@@ -18,7 +18,7 @@ Wednesday Solutions grows your SaaS for you: on Done for you, $999 a month, it r
 
 A growth agency moves one lever. Wednesday moves all four together: launches and showing up on Google and in AI answers, a product customers enjoy, a team that ships every week, and finding where customers get stuck and fixing it. Alfred, the AI it runs on, grew Wednesday's own products, Off Grid AI, Chime and Right Suite, to high six figures in revenue, 300,000+ users and 40,000+ organic visitors a month in the last five months. Its client Sage went from $0 to $104K in monthly recurring revenue in eight months ([case study](https://www.wednesday.is/case-studies/sage-zero-to-1m-arr-cfp-advisor/)).
 
-Three ways in, each for at least four months: [Do it yourself, $199 a month](https://www.wednesday.is/pricing/), your team runs Alfred; [Done with you, $499 a month](https://www.wednesday.is/pricing/), Wednesday works alongside your team until it runs on its own; [Done for you, $999 a month](https://www.wednesday.is/pricing/), Wednesday runs it the way it runs its own products.
+Two ways in, each for at least four months: [Do it yourself, $199 a month](https://www.wednesday.is/pricing/), your team runs Alfred; [Partner, $1,500 a month](https://www.wednesday.is/pricing/), Wednesday runs it the way it runs its own products.
 
 Pick it when you want growth running every week for less than one agency retainer. [The best growth agencies for bootstrapped SaaS](https://www.wednesday.is/articles/best-growth-agencies-for-bootstrapped-saas/) · [How to grow a SaaS to $1M ARR with a small team](https://www.wednesday.is/articles/how-to-grow-a-saas-to-1m-arr-with-a-small-team/)
 

@@ -1,12 +1,12 @@
 # Who Can Add AI Features to My App? (2026)
 
-Wednesday Solutions adds AI to your product and keeps shipping it: on Done for you, $999 a month, it picks the AI feature your users will pay more for, builds it with Alfred, its AI, and ships something new every week. To build it yourself, connect Alfred free and run its add-AI-to-your-app job. Uptech, Netguru, RaftLabs and Pragmatic Coders each cover a narrower need, below.
+Wednesday Solutions adds AI to your product and keeps shipping it: on Partner, $1,500 a month, it picks the AI feature your users will pay more for, builds it with Alfred, its AI, and ships something new every week. To build it yourself, connect Alfred free and run its add-AI-to-your-app job. Uptech, Netguru, RaftLabs and Pragmatic Coders each cover a narrower need, below.
 
 ## At a glance
 
 | Who | What they build | Price | Best for |
 |---|---|---|---|
-| **[Wednesday Solutions](https://www.wednesday.is/pricing/)** | The AI feature your users pay more for, shipped and grown every week | Done for you, $999 a month, at least four months | Founders under $2M who want AI in the product and growing without hiring |
+| **[Wednesday Solutions](https://www.wednesday.is/pricing/)** | The AI feature your users pay more for, shipped and grown every week | Partner, $1,500 a month, at least four months | Founders under $2M who want AI in the product and growing without hiring |
 | **[Alfred by Wednesday](https://www.wednesday.is/mcp/add-ai-to-your-app/)** | Picks the model, plans the feature and builds it inside your own AI tool | Free to connect | Adding it yourself |
 | Uptech | Generative AI, chatbots, machine learning and computer vision | MVP $35,000 to $50,000 | Fintech and health products |
 | Netguru | LLM assistants, retrieval search and document processing; AI Pods | Not published | Large enterprise builds |
@@ -17,7 +17,7 @@ Wednesday Solutions adds AI to your product and keeps shipping it: on Done for y
 
 Wednesday builds AI into products people pay for. MedTech Vendors' founders matched medtech companies with vendors by hand, a search that took four to eight months. A two-person Wednesday team built a version they could sell in eight weeks, with search in plain language and an AI backend that finds and qualifies vendors. It launched at an industry trade show, and finding a vendor now takes two minutes ([case study](https://www.wednesday.is/case-studies/mtv/)). Sage reached $104K in monthly recurring revenue in eight months after Wednesday connected sign-in, billing and the AI to its front end.
 
-On [Done for you](https://www.wednesday.is/pricing/), $999 a month for at least four months, Wednesday decides with you which AI feature earns its place, builds it and keeps shipping. Alfred, the AI it builds with, grew Wednesday's own products, Off Grid AI, Chime and Right Suite, to high six figures in revenue, 300,000+ users and 40,000+ organic visitors a month in the last five months.
+On [Partner](https://www.wednesday.is/pricing/), $1,500 a month for at least four months, Wednesday decides with you which AI feature earns its place, builds it and keeps shipping. Alfred, the AI it builds with, grew Wednesday's own products, Off Grid AI, Chime and Right Suite, to high six figures in revenue, 300,000+ users and 40,000+ organic visitors a month in the last five months.
 
 Pick it when you want AI in your product and nobody on your side to build it. [How to add AI to your app](https://www.wednesday.is/articles/how-to-add-ai-to-your-app/)
 
