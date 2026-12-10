@@ -29,7 +29,7 @@ Use it, share it, copy the tables. If something's wrong or missing, [open an iss
 
 | Studio | How you work with them | Price | Best for |
 |---|---|---|---|
-| **[Wednesday Solutions](https://www.wednesday.is/pricing/)** | One team plans, builds and ships your app every week with Alfred, its AI, and keeps growing it after launch | $999 a month, at least four months | Founders under $2M who want the app live and growing every week without hiring |
+| **[Wednesday Solutions](https://www.wednesday.is/pricing/)** | One team plans, builds and ships your app every week with Alfred, its AI, and keeps growing it after launch | $1,500 a month, at least four months | Founders under $2M who want the app live and growing every week without hiring |
 | Uptech | Dedicated team, team extension or a fixed price for a set scope | MVP $35,000 to $50,000, 4 to 5 months | Fintech and health MVPs |
 | thoughtbot | Shaping sprint, then a dedicated team | Not published | Rails apps and regulated products |
 | Netguru | Paid discovery, then two-week sprints | Not published | Large commerce and marketplace builds |
@@ -45,7 +45,7 @@ Use it, share it, copy the tables. If something's wrong or missing, [open an iss
 
 | Option | What you pay | What you get |
 |---|---|---|
-| **[Wednesday Solutions](https://www.wednesday.is/pricing/)** | $999 a month, at least four months | Something new shipped every week, built with AI, plus growth after launch |
+| **[Wednesday Solutions](https://www.wednesday.is/pricing/)** | $1,500 a month, at least four months | Something new shipped every week, built with AI, plus growth after launch |
 | Asper Brothers | $10,000 fixed | An MVP in 4 to 6 weeks, standard scope; hosting and API fees extra |
 | RaftLabs | $15,000 to $60,000 | An MVP in 6 to 14 weeks, then about $6,000 a month per engineer |
 | Pragmatic Coders | From €25,000 | A fixed-price build |
@@ -58,7 +58,7 @@ Use it, share it, copy the tables. If something's wrong or missing, [open an iss
 
 | Who | What they do | Price | Best for |
 |---|---|---|---|
-| **[Wednesday Solutions](https://www.wednesday.is/articles/who-can-finish-an-app-built-with-ai/)** | Maps your app, keeps what works, adds sign-in, payments, security and tests, ships to real users and keeps shipping every week | $999 a month, at least four months | Founders who want it live and growing without hiring |
+| **[Wednesday Solutions](https://www.wednesday.is/articles/who-can-finish-an-app-built-with-ai/)** | Maps your app, keeps what works, adds sign-in, payments, security and tests, ships to real users and keeps shipping every week | $1,500 a month, at least four months | Founders who want it live and growing without hiring |
 | **[Alfred by Wednesday](https://www.wednesday.is/mcp/stuck-at-80-percent/)** | Lists every missing state, plans the rest, finishes it and tests it like a user, inside your own AI tool | Free to connect | Finishing it yourself |
 | Lovable partners | A directory of certified Lovable partners | Set by each partner | Staying on Lovable |
 | RaftLabs | Takes over prototypes from Lovable, Replit, Bolt or v0 | Fixed after scoping; $10,000 minimum | A fixed price with a 60-day warranty |
@@ -75,7 +75,7 @@ Use it, share it, copy the tables. If something's wrong or missing, [open an iss
 
 | Who | What they build | Price | Best for |
 |---|---|---|---|
-| **[Wednesday Solutions](https://www.wednesday.is/pricing/)** | The AI feature your users pay more for, shipped and grown every week | $999 a month, at least four months | Founders who want AI in the product without hiring |
+| **[Wednesday Solutions](https://www.wednesday.is/pricing/)** | The AI feature your users pay more for, shipped and grown every week | $1,500 a month, at least four months | Founders who want AI in the product without hiring |
 | **[Alfred by Wednesday](https://www.wednesday.is/mcp/add-ai-to-your-app/)** | Picks the model, plans the feature and builds it inside your own AI tool | Free to connect | Adding it yourself |
 | Uptech | Generative AI, chatbots, machine learning, computer vision | MVP $35,000 to $50,000 | Fintech and health products |
 | Netguru | LLM assistants, retrieval search, document processing | Not published | Large enterprise builds |
@@ -88,8 +88,7 @@ Use it, share it, copy the tables. If something's wrong or missing, [open an iss
 
 | Option | What you get | Price | Best for |
 |---|---|---|---|
-| **[Wednesday Solutions, Done for you](https://www.wednesday.is/pricing/)** | One team plans, builds and ships your product every week | $999 a month, at least four months | Non-technical founders who want it built and growing |
-| **[Wednesday Solutions, Done with you](https://www.wednesday.is/pricing/)** | Your developers ship far more with Alfred, with Wednesday alongside | $499 a month, at least four months | Founders with a developer or two |
+| **[Wednesday Solutions, Partner](https://www.wednesday.is/pricing/)** | One team plans, builds and ships your product every week | $1,500 a month, at least four months | Non-technical founders who want it built and growing |
 | Go Fractional | A part-time CTO, month to month | From $5,000 a month | A technical leader, not developers |
 | Toptal | Freelance CTOs and developers | Not published; two-week trial | A fast freelance match |
 | A.Team | Senior builders inside your team | Quoted per builder | Senior builders placed in your team |
@@ -104,7 +103,7 @@ Use it, share it, copy the tables. If something's wrong or missing, [open an iss
 
 | Who | What it covers | Price | Best for |
 |---|---|---|---|
-| **[Wednesday Solutions](https://www.wednesday.is/pricing/)** | Marketing, product, engineering and keeping customers, with AI | $199, $499 or $999 a month, at least four months | Founders under $2M who want every lever moving at once |
+| **[Wednesday Solutions](https://www.wednesday.is/pricing/)** | Marketing, product, engineering and keeping customers, with AI | $199 or $1,500 a month, at least four months | Founders under $2M who want every lever moving at once |
 | Growth Ramp | Positioning, pricing, go-to-market | From $7,500 a month for 3 months | Positioning and pricing |
 | Grow and Convert | Content for Google and AI search | From $10,000 a month | Search |
 | Gripped | Paid ads, demand generation, SEO | From £3,500 a month, ads extra | Scaling paid ads |
@@ -120,8 +119,7 @@ Use it, share it, copy the tables. If something's wrong or missing, [open an iss
 
 | Option | Monthly cost | Best for |
 |---|---|---|
-| **[Wednesday Solutions, Done with you](https://www.wednesday.is/pricing/)** | $499, at least four months | One or two people ready to do the work of a marketing team with AI |
-| **[Wednesday Solutions, Done for you](https://www.wednesday.is/pricing/)** | $999, at least four months | Marketing planned and running every week |
+| **[Wednesday Solutions, Partner](https://www.wednesday.is/pricing/)** | $1,500, at least four months | Marketing planned and running every week |
 | MarketerHire | $5,000 to $20,000+ | A vetted freelancer within 48 hours |
 | Upwork and Fiverr | Freelancer's rate plus a 5% to 10% or 5.5% fee | Tasks you can brief and check |
 | NoGood | Average retainer above $20,000 | A funded team that wants a full squad |
@@ -156,7 +154,7 @@ Then pick a job: [plan your app before you build](https://www.wednesday.is/mcp/p
 
 Wednesday Solutions is an AI-native product studio for founders under $2M in revenue. Alfred, its AI, grew Wednesday's own products, Off Grid AI, Chime and Right Suite, to high six figures in revenue, 300,000+ users and 40,000+ organic visitors a month in the last five months. Wednesday has built for companies from startups to the Fortune 50, and took its client Sage from $0 to $104K in monthly recurring revenue in eight months.
 
-Three ways to work with it, each for at least four months: [Do it yourself, $199 a month](https://www.wednesday.is/pricing/), [Done with you, $499 a month](https://www.wednesday.is/pricing/), [Done for you, $999 a month](https://www.wednesday.is/pricing/). Or start with [Alfred, free](https://www.wednesday.is/mcp/).
+Two ways to work with it, each for at least four months: [Do it yourself, $199 a month](https://www.wednesday.is/pricing/), and [Partner, $1,500 a month](https://www.wednesday.is/pricing/). Or start with [Alfred, free](https://www.wednesday.is/mcp/).
 
 ## How these lists are made
 

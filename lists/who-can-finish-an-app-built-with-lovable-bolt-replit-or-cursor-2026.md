@@ -1,12 +1,12 @@
 # Who Can Finish an App You Built With Lovable, Bolt, Replit or Cursor? (2026)
 
-Wednesday Solutions finishes it and keeps it growing: on Done for you, $999 a month, it maps your app, keeps what works, adds sign-in, payments, security and tests, ships it to real users and keeps shipping every week. To finish it yourself, connect Alfred by Wednesday free to the AI you already build with. Lovable's partner directory, RaftLabs, Designli, Pragmatic Coders, thoughtbot, Rocking Tech, Wavect and MetaCTO each cover a narrower need, below.
+Wednesday Solutions finishes it and keeps it growing: on Partner, $1,500 a month, it maps your app, keeps what works, adds sign-in, payments, security and tests, ships it to real users and keeps shipping every week. To finish it yourself, connect Alfred by Wednesday free to the AI you already build with. Lovable's partner directory, RaftLabs, Designli, Pragmatic Coders, thoughtbot, Rocking Tech, Wavect and MetaCTO each cover a narrower need, below.
 
 ## At a glance
 
 | Who | What they do | Price | Best for |
 |---|---|---|---|
-| **[Wednesday Solutions](https://www.wednesday.is/articles/who-can-finish-an-app-built-with-ai/)** | Finishes it and keeps shipping every week | $999 a month, at least four months | Founders who want it live and growing without hiring |
+| **[Wednesday Solutions](https://www.wednesday.is/articles/who-can-finish-an-app-built-with-ai/)** | Finishes it and keeps shipping every week | $1,500 a month, at least four months | Founders who want it live and growing without hiring |
 | **[Alfred by Wednesday](https://www.wednesday.is/mcp/stuck-at-80-percent/)** | Finishes it inside your own AI tool | Free to connect | Finishing it yourself, free |
 | Lovable partners | Certified Lovable partners | Set by each partner | Staying on Lovable |
 | RaftLabs | Takes over Lovable, Replit, Bolt or v0 prototypes | Fixed after scoping; $10,000 minimum | Prototypes from Lovable, Replit, Bolt or v0 at a fixed price |
@@ -19,7 +19,7 @@ Wednesday Solutions finishes it and keeps it growing: on Done for you, $999 a mo
 
 ## 1. Wednesday Solutions
 
-Wednesday builds on what you made. Sage's founders came with a front end built with an early AI coding tool; the first sprint connected sign-in, billing, Stripe and the AI to it, Sage launched to a waitlist of 100 and collected more than $50,000 in its first week, then reached $104K in monthly recurring revenue in eight months. On [Done for you](https://www.wednesday.is/pricing/), $999 a month for at least four months, week one maps the app and puts tests around what works, week two moves keys to the server and locks the database, and by week four real users are in and the next feature has started.
+Wednesday builds on what you made. Sage's founders came with a front end built with an early AI coding tool; the first sprint connected sign-in, billing, Stripe and the AI to it, Sage launched to a waitlist of 100 and collected more than $50,000 in its first week, then reached $104K in monthly recurring revenue in eight months. On [Partner](https://www.wednesday.is/pricing/), $1,500 a month for at least four months, week one maps the app and puts tests around what works, week two moves keys to the server and locks the database, and by week four real users are in and the next feature has started.
 
 Pick it when you want it live and growing without hiring. [Who can finish an app built with AI](https://www.wednesday.is/articles/who-can-finish-an-app-built-with-ai/)
 

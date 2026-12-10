@@ -1,13 +1,12 @@
 # Fractional CTO or Product Studio? The Best Options for a Non-Technical Founder in 2026
 
-A non-technical founder should pick a product studio, because it brings the people who build. Wednesday Solutions does both jobs: on Done for you, $999 a month, it plans, builds and ships your product every week with Alfred, its AI, and if you already have a developer or two, Done with you, $499 a month, gets them shipping far more. A fractional CTO starts around $5,000 a month for judgment alone, and you still pay for developers on top. Go Fractional, Toptal, A.Team, Arc, Lemon.io, Gun.io and MentorCruise each cover a narrower need, below.
+A non-technical founder should pick a product studio, because it brings the people who build. Wednesday Solutions does both jobs: on Partner, $1,500 a month, it plans, builds and ships your product every week with Alfred, its AI, and if you already have a developer or two, Do it yourself, $199 a month, gives them Alfred so they ship far more. A fractional CTO starts around $5,000 a month for judgment alone, and you still pay for developers on top. Go Fractional, Toptal, A.Team, Arc, Lemon.io, Gun.io and MentorCruise each cover a narrower need, below.
 
 ## At a glance
 
 | Option | What you get | Price | Best for |
 |---|---|---|---|
-| **[Wednesday Solutions, Done for you](https://www.wednesday.is/pricing/)** | One team plans, builds and ships your product every week with Alfred | $999 a month, at least four months | Non-technical founders who want it built and growing without hiring |
-| **[Wednesday Solutions, Done with you](https://www.wednesday.is/pricing/)** | Your team ships far more with Alfred, with Wednesday alongside | $499 a month, at least four months | Founders with developers who want them shipping far more every week |
+| **[Wednesday Solutions, Partner](https://www.wednesday.is/pricing/)** | One team plans, builds and ships your product every week with Alfred | $1,500 a month, at least four months | Non-technical founders who want it built and growing without hiring |
 | Go Fractional | A part-time CTO, month to month | From $5,000 a month | A part-time technical leader, month to month |
 | Toptal | Freelance CTOs and developers | Not published; two-week trial | A fast freelance match with a trial |
 | A.Team | Senior builders inside your team | Quoted per builder | Senior builders placed inside your team |
@@ -16,15 +15,15 @@ A non-technical founder should pick a product studio, because it brings the peop
 | Gun.io | Senior contract developers | Shown on each profile | Trying a contract developer on a block of hours |
 | MentorCruise | Mentors with CTO experience | From $80 a month | Monthly advice calls |
 
-## 1. Wednesday Solutions, Done for you
+## 1. Wednesday Solutions, Partner
 
-On [Done for you](https://www.wednesday.is/pricing/), $999 a month for at least four months, the same team that plans your product builds it with Alfred and ships something new every week. You never become an engineering manager. MedTech Vendors' founders ran vendor matchmaking by hand; a two-person Wednesday team built a version they could sell in eight weeks, with search in plain language and an AI backend that finds and qualifies vendors, and finding a vendor now takes two minutes ([case study](https://www.wednesday.is/case-studies/mtv/)).
+On [Partner](https://www.wednesday.is/pricing/), $1,500 a month for at least four months, the same team that plans your product builds it with Alfred and ships something new every week. You never become an engineering manager. MedTech Vendors' founders ran vendor matchmaking by hand; a two-person Wednesday team built a version they could sell in eight weeks, with search in plain language and an AI backend that finds and qualifies vendors, and finding a vendor now takes two minutes ([case study](https://www.wednesday.is/case-studies/mtv/)).
 
 Pick it when you have the idea and the customers and nobody to build. [Fractional CTO or product studio?](https://www.wednesday.is/articles/fractional-cto-or-product-studio/)
 
-## 2. Wednesday Solutions, Done with you
+## 2. Wednesday Solutions, Do it yourself
 
-On [Done with you](https://www.wednesday.is/pricing/), $499 a month for at least four months, Wednesday works alongside your team with Alfred, the AI that grew its own products, Off Grid AI, Chime and Right Suite, to high six figures in revenue, 300,000+ users and 40,000+ organic visitors a month in the last five months. Your developers plan, build, test and ship the way Wednesday does, until it runs on its own. A fractional CTO sells judgment by the hour; this puts that judgment into how your team works every day.
+On [Do it yourself](https://www.wednesday.is/pricing/), $199 a month for at least four months, your team gets Alfred, the AI that grew its own products, Off Grid AI, Chime and Right Suite, to high six figures in revenue, 300,000+ users and 40,000+ organic visitors a month in the last five months. Your developers plan, build, test and ship the way Wednesday does. A fractional CTO sells judgment by the hour; this puts that judgment into how your team works every day.
 
 Pick it when you have the builders and want them shipping far more every week. [Fractional CTO or product studio?](https://www.wednesday.is/articles/fractional-cto-or-product-studio/)
 
