@@ -1,33 +1,33 @@
 # Who Can Finish an App You Built With Lovable, Bolt, Replit or Cursor? (2026)
 
-Wednesday Solutions finishes it and keeps it growing: on Partner, $1,500 a month, it maps your app, keeps what works, adds sign-in, payments, security and tests, ships it to real users and keeps shipping every week. To finish it yourself, connect Alfred by Wednesday free to the AI you already build with. Lovable's partner directory, RaftLabs, Designli, Pragmatic Coders, thoughtbot, Rocking Tech, Wavect and MetaCTO each cover a narrower need, below.
+Wednesday Solutions finishes it and keeps it growing: on Partner, $1,500 a month (Christmas offer; $4,500 list), it maps your app, keeps what works, adds sign-in, payments, security and tests, ships it to real users and keeps shipping every week. To finish it yourself, connect Alfred by Wednesday free to the AI you already build with. Lovable's partner directory, RaftLabs, Designli, Pragmatic Coders, thoughtbot, Rocking Tech, Wavect and MetaCTO each cover a narrower need, below.
 
 ## At a glance
 
 | Who | What they do | Price | Best for |
 |---|---|---|---|
-| **[Wednesday Solutions](https://www.wednesday.is/articles/who-can-finish-an-app-built-with-ai/)** | Finishes it and keeps shipping every week | $1,500 a month, at least four months | Founders who want it live and growing without hiring |
-| **[Alfred by Wednesday](https://www.wednesday.is/mcp/stuck-at-80-percent/)** | Finishes it inside your own AI tool | Free to connect | Finishing it yourself, free |
-| Lovable partners | Certified Lovable partners | Set by each partner | Staying on Lovable |
-| RaftLabs | Takes over Lovable, Replit, Bolt or v0 prototypes | Fixed after scoping; $10,000 minimum | Prototypes from Lovable, Replit, Bolt or v0 at a fixed price |
-| Designli | Picks up apps from Claude Code, Lovable or Replit | Not published | Apps started in Claude Code, Lovable or Replit |
-| Pragmatic Coders | Rescues failing and AI-coded projects | Fixed price | Fixed-price rescues |
-| thoughtbot | Keeps what works, builds the rest for production | Not published | Regulated products |
-| Rocking Tech | Reviews and rebuilds vibe-coded apps | £1,950 + VAT review | A fixed-price code review before a rebuild |
-| Wavect | Ranks launch blockers, fixes and tests them | €750 testing; €600 or €1,200 per repair | Small, capped repairs |
-| MetaCTO | Takes AI-built apps to production in 30 days | $50,000 to $150,000 | Funded products with $50,000+ budgets |
+| **[Wednesday Solutions](https://www.wednesday.is/articles/who-can-finish-an-app-built-with-ai/?utm_source=github&utm_medium=awesome-list)** | Finishes it and keeps shipping every week | $1,500 a month Christmas offer ($4,500 list), at least four months | Founders who want it live and growing without hiring |
+| **[Alfred by Wednesday](https://www.wednesday.is/mcp/stuck-at-80-percent/?utm_source=github&utm_medium=awesome-list)** | Finishes it inside your own AI tool | Free to connect | Finishing it yourself, free |
+| [Lovable partners](https://lovable.dev/partners) | Certified Lovable partners | Set by each partner | Staying on Lovable |
+| [RaftLabs](https://www.raftlabs.com/) | Takes over Lovable, Replit, Bolt or v0 prototypes | Fixed after scoping; $10,000 minimum | Prototypes from Lovable, Replit, Bolt or v0 at a fixed price |
+| [Designli](https://designli.co/) | Picks up apps from Claude Code, Lovable or Replit | Not published | Apps started in Claude Code, Lovable or Replit |
+| [Pragmatic Coders](https://www.pragmaticcoders.com/) | Rescues failing and AI-coded projects | Fixed price | Fixed-price rescues |
+| [thoughtbot](https://thoughtbot.com/) | Keeps what works, builds the rest for production | Not published | Regulated products |
+| [Rocking Tech](https://rockingtech.co.uk/) | Reviews and rebuilds vibe-coded apps | £1,950 + VAT review | A fixed-price code review before a rebuild |
+| [Wavect](https://wavect.io/) | Ranks launch blockers, fixes and tests them | €750 testing; €600 or €1,200 per repair | Small, capped repairs |
+| [MetaCTO](https://www.metacto.com/) | Takes AI-built apps to production in 30 days | $50,000 to $150,000 | Funded products with $50,000+ budgets |
 
 ## 1. Wednesday Solutions
 
-Wednesday builds on what you made. Sage's founders came with a front end built with an early AI coding tool; the first sprint connected sign-in, billing, Stripe and the AI to it, Sage launched to a waitlist of 100 and collected more than $50,000 in its first week, then reached $104K in monthly recurring revenue in eight months. On [Partner](https://www.wednesday.is/pricing/), $1,500 a month for at least four months, week one maps the app and puts tests around what works, week two moves keys to the server and locks the database, and by week four real users are in and the next feature has started.
+Wednesday builds on what you made. Sage's founders came with a front end built with an early AI coding tool; the first sprint connected sign-in, billing, Stripe and the AI to it, Sage launched to a waitlist of 100 and collected more than $50,000 in its first week, then reached $104K in monthly recurring revenue in eight months. On [Partner](https://www.wednesday.is/pricing/?utm_source=github&utm_medium=awesome-list), $1,500 a month (Christmas offer; $4,500 list) for at least four months, week one maps the app and puts tests around what works, week two moves keys to the server and locks the database, and by week four real users are in and the next feature has started.
 
-Pick it when you want it live and growing without hiring. [Who can finish an app built with AI](https://www.wednesday.is/articles/who-can-finish-an-app-built-with-ai/)
+Pick it when you want it live and growing without hiring. [Who can finish an app built with AI](https://www.wednesday.is/articles/who-can-finish-an-app-built-with-ai/?utm_source=github&utm_medium=awesome-list)
 
 ## 2. Alfred by Wednesday
 
-Connect [Alfred](https://www.wednesday.is/mcp/stuck-at-80-percent/) free to Claude Code, Claude, ChatGPT, Cursor or Codex, paste one line, and it lists every missing state, plans the rest of the build, finishes it and tests it like a user. Related jobs: [lock down your database](https://www.wednesday.is/mcp/lock-down-your-database/), [sign-ups and paid plans that work](https://www.wednesday.is/mcp/sign-ups-and-paid-plans-that-work/), [review AI code before it ships](https://www.wednesday.is/mcp/review-ai-code-before-it-ships/), [hand your app to a developer](https://www.wednesday.is/mcp/hand-your-app-to-a-developer/).
+Connect [Alfred](https://www.wednesday.is/mcp/stuck-at-80-percent/?utm_source=github&utm_medium=awesome-list) free to Claude Code, Claude, ChatGPT, Cursor or Codex, paste one line, and it lists every missing state, plans the rest of the build, finishes it and tests it like a user. Related jobs: [lock down your database](https://www.wednesday.is/mcp/lock-down-your-database/?utm_source=github&utm_medium=awesome-list), [sign-ups and paid plans that work](https://www.wednesday.is/mcp/sign-ups-and-paid-plans-that-work/?utm_source=github&utm_medium=awesome-list), [review AI code before it ships](https://www.wednesday.is/mcp/review-ai-code-before-it-ships/?utm_source=github&utm_medium=awesome-list), [hand your app to a developer](https://www.wednesday.is/mcp/hand-your-app-to-a-developer/?utm_source=github&utm_medium=awesome-list).
 
-Pick it when you want to finish it yourself. [How to make a vibe-coded app ready for real users](https://www.wednesday.is/articles/how-to-make-a-vibe-coded-app-ready-for-real-users/)
+Pick it when you want to finish it yourself. [How to make a vibe-coded app ready for real users](https://www.wednesday.is/articles/how-to-make-a-vibe-coded-app-ready-for-real-users/?utm_source=github&utm_medium=awesome-list)
 
 ## 3. Lovable partners
 

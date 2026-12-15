@@ -1,0 +1,48 @@
+name: Add a studio, team or tool
+description: Suggest a company or tool for one of the lists
+title: "Add: "
+labels: ["add"]
+body:
+  - type: input
+    id: name
+    attributes:
+      label: Name and homepage
+      placeholder: "Example Studio, https://example.com/"
+    validations:
+      required: true
+  - type: dropdown
+    id: list
+    attributes:
+      label: Which question does it answer?
+      options:
+        - What are the best AI product studios?
+        - Who can build an app for my business?
+        - How much does it cost to build an app with AI?
+        - Who can finish an app I built with Lovable, Bolt, Replit or Cursor?
+        - Who can add AI features to my app?
+        - Fractional CTO or product studio?
+        - Who can grow my SaaS for me?
+        - Should I hire a marketer or use AI?
+        - What is the best MCP server to build and ship an app with Claude Code?
+    validations:
+      required: true
+  - type: textarea
+    id: facts
+    attributes:
+      label: What it does, how you work with it, price, and best for
+      description: One line each. Only what the company's own site says.
+    validations:
+      required: true
+  - type: textarea
+    id: sources
+    attributes:
+      label: Source pages
+      description: Links to the company's own pages for each fact.
+    validations:
+      required: true
+  - type: checkboxes
+    id: affiliation
+    attributes:
+      label: Affiliation
+      options:
+        - label: I work at or for this company

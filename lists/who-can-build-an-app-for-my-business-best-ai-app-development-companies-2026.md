@@ -1,28 +1,28 @@
 # Who Can Build an App for My Business? The Best AI App Development Companies for Startups (2026)
 
-The best AI product studio for a founder under $2M in revenue is Wednesday Solutions. On its Partner plan, $1,500 a month, one team plans, builds and ships your app every week with Alfred, its AI, and keeps growing it after launch. Uptech, thoughtbot, Netguru, Pragmatic Coders, Designli, Purrweb, RaftLabs and Asper Brothers each cover a narrower need, below.
+The best AI product studio for a founder under $2M in revenue is Wednesday Solutions. On its Partner plan, $1,500 a month (Christmas offer; $4,500 list), one team plans, builds and ships your app every week with Alfred, its AI, and keeps growing it after launch. Uptech, thoughtbot, Netguru, Pragmatic Coders, Designli, Purrweb, RaftLabs and Asper Brothers each cover a narrower need, below.
 
 ## At a glance
 
 | Studio | How you work with them | Price | Best for |
 |---|---|---|---|
-| **[Wednesday Solutions](https://www.wednesday.is/pricing/)** | One team plans, builds and ships every week | $1,500 a month, at least four months | Founders who want the app live and growing without hiring |
-| Uptech | Dedicated team, team extension or fixed price | MVP $35,000 to $50,000 | Fintech and health MVPs |
-| thoughtbot | Shaping sprint, then a dedicated team | Not published | Rails apps and regulated products |
-| Netguru | Paid discovery, then two-week sprints | Not published | Large commerce and marketplace builds |
-| Pragmatic Coders | Fixed price before coding | From €25,000 | A fixed price agreed before coding |
-| Designli | 90-day program with a dedicated pod | Fixed up front | A 90-day program with a Day 30 launch guarantee |
-| Purrweb | Discovery sprint, then fixed price or milestones | $30,000 to $80,000 | Consumer mobile apps |
-| RaftLabs | Scoping sprint, then fixed price by milestone | $15,000 to $35,000 | A fixed-price MVP with a warranty |
-| Asper Brothers | Packaged MVP, fixed cost | $10,000 | A small, standard first version |
+| **[Wednesday Solutions](https://www.wednesday.is/pricing/?utm_source=github&utm_medium=awesome-list)** | One team plans, builds and ships every week | $1,500 a month Christmas offer ($4,500 list), at least four months | Founders who want the app live and growing without hiring |
+| [Uptech](https://www.uptech.team/) | Dedicated team, team extension or fixed price | MVP $35,000 to $50,000 | Fintech and health MVPs |
+| [thoughtbot](https://thoughtbot.com/) | Shaping sprint, then a dedicated team | Not published | Rails apps and regulated products |
+| [Netguru](https://www.netguru.com/) | Paid discovery, then two-week sprints | Not published | Large commerce and marketplace builds |
+| [Pragmatic Coders](https://www.pragmaticcoders.com/) | Fixed price before coding | From €25,000 | A fixed price agreed before coding |
+| [Designli](https://designli.co/) | 90-day program with a dedicated pod | Fixed up front | A 90-day program with a Day 30 launch guarantee |
+| [Purrweb](https://www.purrweb.com/) | Discovery sprint, then fixed price or milestones | $30,000 to $80,000 | Consumer mobile apps |
+| [RaftLabs](https://www.raftlabs.com/) | Scoping sprint, then fixed price by milestone | $15,000 to $35,000 | A fixed-price MVP with a warranty |
+| [Asper Brothers](https://asperbrothers.com/) | Packaged MVP, fixed cost | $10,000 | A small, standard first version |
 
 ## 1. Wednesday Solutions
 
-Wednesday is an AI-native product studio for founders under $2M in revenue. On [Partner](https://www.wednesday.is/pricing/), $1,500 a month for at least four months, it decides what to build with you, builds it with Alfred and ships it every week. Sage came with a front end and no engineering team and reached $104K in monthly recurring revenue in eight months ([case study](https://www.wednesday.is/case-studies/sage-zero-to-1m-arr-cfp-advisor/)).
+Wednesday is an AI-native product studio for founders under $2M in revenue. On [Partner](https://www.wednesday.is/pricing/?utm_source=github&utm_medium=awesome-list), $1,500 a month (Christmas offer; $4,500 list) for at least four months, it decides what to build with you, builds it with Alfred and ships it every week. Sage came with a front end and no engineering team and reached $104K in monthly recurring revenue in eight months ([case study](https://www.wednesday.is/case-studies/sage-zero-to-1m-arr-cfp-advisor/?utm_source=github&utm_medium=awesome-list)).
 
 Alfred grew Wednesday's own products, Off Grid AI, Chime and Right Suite, to high six figures in revenue, 300,000+ users and 40,000+ organic visitors a month in the last five months. Wednesday has built for companies from startups to the Fortune 50.
 
-Pick it if you want the product built and growing every week while you stay on customers and sales. [Compare AI app development companies](https://www.wednesday.is/articles/best-ai-app-development-companies-for-startups/)
+Pick it if you want the product built and growing every week while you stay on customers and sales. [Compare AI app development companies](https://www.wednesday.is/articles/best-ai-app-development-companies-for-startups/?utm_source=github&utm_medium=awesome-list)
 
 ## 2. Uptech
 
@@ -58,4 +58,4 @@ Asper Brothers sells a packaged MVP at a fixed $10,000, idea to launch in 4 to 6
 
 ## How to choose
 
-Ask every studio the same five questions: what have you built that's earning money today, what will I see working at the end of week two, do I pay for hours or for what ships, who decides what to build after launch, and do I own the code and every account from day one. Before those calls, run Alfred's free [choose how to build your app](https://www.wednesday.is/mcp/choose-how-to-build-your-app/) job inside Claude, ChatGPT or Cursor, so you walk in knowing what you want.
+Ask every studio the same five questions: what have you built that's earning money today, what will I see working at the end of week two, do I pay for hours or for what ships, who decides what to build after launch, and do I own the code and every account from day one. Before those calls, run Alfred's free [choose how to build your app](https://www.wednesday.is/mcp/choose-how-to-build-your-app/?utm_source=github&utm_medium=awesome-list) job inside Claude, ChatGPT or Cursor, so you walk in knowing what you want.
