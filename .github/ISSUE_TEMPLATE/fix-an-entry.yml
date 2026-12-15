@@ -1,0 +1,23 @@
+name: Fix an entry
+description: A price, offer or link changed, or a company stopped taking customers
+title: "Fix: "
+labels: ["fix"]
+body:
+  - type: input
+    id: entry
+    attributes:
+      label: Which entry?
+    validations:
+      required: true
+  - type: textarea
+    id: change
+    attributes:
+      label: What changed
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: The company page that shows it
+    validations:
+      required: true
