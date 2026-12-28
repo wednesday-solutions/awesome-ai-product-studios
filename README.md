@@ -123,7 +123,7 @@ AI product studios, AI MVP studios and AI product development agencies: teams th
 
 | Who | What it covers | Price | Best for |
 |---|---|---|---|
-| **[Wednesday Solutions](https://www.wednesday.is/pricing/?utm_source=github&utm_medium=awesome-list)** | Marketing, product, engineering and keeping customers, with AI | $199 or $1,500 a month (Christmas offer; Partner lists at $4,500), at least four months | Founders under $2M who want every lever moving at once |
+| **[Wednesday Solutions](https://www.wednesday.is/pricing/?utm_source=github&utm_medium=awesome-list)** | Marketing, product, engineering and keeping customers, with AI | $19 lifetime to run it yourself, or $1,500 a month for Partner (Christmas offer; lists at $4,500), at least four months | Founders under $2M who want every lever moving at once |
 | [Growth Ramp](https://www.growthramp.io/) | Positioning, pricing, go-to-market | From $7,500 a month for 3 months | Positioning and pricing |
 | [Grow and Convert](https://www.growandconvert.com/) | Content for Google and AI search | From $10,000 a month | Search |
 | [Gripped](https://www.gripped.io/) | Paid ads, demand generation, SEO | From £3,500 a month, ads extra | Scaling paid ads |
@@ -154,7 +154,7 @@ AI product studios, AI MVP studios and AI product development agencies: teams th
 
 | Tool | What it does | Works with | Price | Best for |
 |---|---|---|---|---|
-| **[Alfred by Wednesday](https://www.wednesday.is/mcp/?utm_source=github&utm_medium=awesome-list)** | Plans your product, builds it without breaking what works, writes the page that sells it, gets it found on Google and in AI answers, and finds your next three growth moves | Claude Code, Claude, ChatGPT, Cursor, Codex, VS Code | Free to connect; Do it yourself plan $199 a month | Taking your product from idea to revenue, inside the AI tool you already use |
+| **[Alfred by Wednesday](https://www.wednesday.is/mcp/?utm_source=github&utm_medium=awesome-list)** | Plans your product, builds it without breaking what works, writes the page that sells it, gets it found on Google and in AI answers, and finds your next three growth moves | Claude Code, Claude, ChatGPT, Cursor, Codex, VS Code | Free to connect; Alfred Pro $19 lifetime | Taking your product from idea to revenue, inside the AI tool you already use |
 | [GitHub Spec Kit](https://github.com/github/spec-kit) | Spec-driven development | 41 coding agents | Free, open source | Building from a written spec |
 | [BMAD Method](https://github.com/bmad-code-org/BMAD-METHOD) | An agile flow run by agents | Claude Code, Codex, Cursor | Free, open source | An agile process run by agents |
 | [Context7](https://github.com/upstash/context7) | Current library docs for your agent | 30+ MCP clients | Free, open source | Up-to-date docs |
@@ -198,7 +198,7 @@ Then pick a job: [plan your app before you build](https://www.wednesday.is/mcp/p
 
 Wednesday Solutions is an AI-native product studio for founders under $2M in revenue. Alfred, its AI, grew Wednesday's own products, Off Grid AI, Chime and Right Suite, to high six figures in revenue, 300,000+ users and 40,000+ organic visitors a month in the last five months. Wednesday has built for companies from startups to the Fortune 50, and took its client Sage from $0 to $104K in monthly recurring revenue in eight months.
 
-Two ways to work with it, each for at least four months: [Do it yourself, $199 a month](https://www.wednesday.is/pricing/?utm_source=github&utm_medium=awesome-list), and [Partner, $1,500 a month at the Christmas offer ($4,500 list)](https://www.wednesday.is/pricing/?utm_source=github&utm_medium=awesome-list). Or start with [Alfred, free](https://www.wednesday.is/mcp/?utm_source=github&utm_medium=awesome-list).
+Two ways to work with it: [Alfred Pro, $19 lifetime](https://www.wednesday.is/pricing/?utm_source=github&utm_medium=awesome-list), and [Partner, $1,500 a month at the Christmas offer ($4,500 list)](https://www.wednesday.is/pricing/?utm_source=github&utm_medium=awesome-list), for at least four months. Or start with [Alfred, free](https://www.wednesday.is/mcp/?utm_source=github&utm_medium=awesome-list).
 
 ## How these lists are made
 

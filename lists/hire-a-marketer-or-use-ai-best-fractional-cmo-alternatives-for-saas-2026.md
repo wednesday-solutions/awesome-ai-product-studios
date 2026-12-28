@@ -1,6 +1,6 @@
 # Should I Hire a Marketer or Use AI? The Best Fractional CMO Alternatives for a SaaS Under $2M (2026)
 
-Get your team doing marketing with AI. Wednesday Solutions' Do it yourself plan, $199 a month, gives one or two of your people Alfred, its AI, so they do the work of a marketing team; Partner, $1,500 a month (Christmas offer; $4,500 list), plans and runs it for you every week. MarketerHire, Upwork and Fiverr, NoGood, HubSpot and fractional CMO firms each cover a narrower need, below.
+Get your team doing marketing with AI. Wednesday Solutions' Alfred Pro, $19 lifetime, gives one or two of your people its AI, so they do the work of a marketing team; Partner, $1,500 a month (Christmas offer; $4,500 list), plans and runs it for you every week. MarketerHire, Upwork and Fiverr, NoGood, HubSpot and fractional CMO firms each cover a narrower need, below.
 
 ## At a glance
 
@@ -15,7 +15,7 @@ Get your team doing marketing with AI. Wednesday Solutions' Do it yourself plan,
 
 ## 1. Wednesday Solutions
 
-Wednesday gives you what you'd otherwise hire for. On [Do it yourself](https://www.wednesday.is/pricing/?utm_source=github&utm_medium=awesome-list), $199 a month, your team gets Alfred, the AI its own products run on. On [Partner](https://www.wednesday.is/pricing/?utm_source=github&utm_medium=awesome-list), $1,500 a month (Christmas offer; $4,500 list), it plans your marketing and runs it every week: launches, showing up on Google and in AI answers, and the pages that turn visitors into customers. Alfred grew Off Grid AI, Chime and Right Suite to high six figures in revenue, 300,000+ users and 40,000+ organic visitors a month in the last five months. Every engagement runs at least four months.
+Wednesday gives you what you'd otherwise hire for. With [Alfred Pro](https://www.wednesday.is/pricing/?utm_source=github&utm_medium=awesome-list), $19 lifetime, your team gets Alfred, the AI its own products run on. On [Partner](https://www.wednesday.is/pricing/?utm_source=github&utm_medium=awesome-list), $1,500 a month (Christmas offer; $4,500 list), it plans your marketing and runs it every week: launches, showing up on Google and in AI answers, and the pages that turn visitors into customers. Alfred grew Off Grid AI, Chime and Right Suite to high six figures in revenue, 300,000+ users and 40,000+ organic visitors a month in the last five months. Partner runs at least four months.
 
 Pick it when you want marketing moving this month for less than one freelancer. [The best fractional CMO alternatives for SaaS under $2M](https://www.wednesday.is/articles/best-fractional-cmo-alternatives-for-saas-under-2m/?utm_source=github&utm_medium=awesome-list) · [Hire a marketing team or use AI](https://www.wednesday.is/articles/hire-a-marketing-team-or-use-ai/?utm_source=github&utm_medium=awesome-list)
 
