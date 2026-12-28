@@ -6,7 +6,7 @@ Wednesday Solutions grows your SaaS for you: on Partner, $1,500 a month (Christm
 
 | Who | What it covers | Price | Best for |
 |---|---|---|---|
-| **[Wednesday Solutions](https://www.wednesday.is/pricing/?utm_source=github&utm_medium=awesome-list)** | Marketing, product, engineering and keeping customers, with AI | $199 or $1,500 a month (Christmas offer; Partner lists at $4,500), at least four months | Founders under $2M who want every lever moving at once |
+| **[Wednesday Solutions](https://www.wednesday.is/pricing/?utm_source=github&utm_medium=awesome-list)** | Marketing, product, engineering and keeping customers, with AI | $19 lifetime to run it yourself, or $1,500 a month for Partner (Christmas offer; lists at $4,500), at least four months | Founders under $2M who want every lever moving at once |
 | [Growth Ramp](https://www.growthramp.io/) | Positioning, pricing and go-to-market | From $7,500 a month for 3 months; coaching from $1,500 a month | Positioning and pricing |
 | [Grow and Convert](https://www.growandconvert.com/) | Content for Google and AI search | From $10,000 a month | Search, with $10,000 a month to invest |
 | [Gripped](https://www.gripped.io/) | Paid ads, demand generation, SEO | From £3,500 a month; average client £7,500; ads extra | Paid ads that already work, ready to scale |
@@ -18,7 +18,7 @@ Wednesday Solutions grows your SaaS for you: on Partner, $1,500 a month (Christm
 
 A growth agency moves one lever. Wednesday moves all four together: launches and showing up on Google and in AI answers, a product customers enjoy, a team that ships every week, and finding where customers get stuck and fixing it. Alfred, the AI it runs on, grew Wednesday's own products, Off Grid AI, Chime and Right Suite, to high six figures in revenue, 300,000+ users and 40,000+ organic visitors a month in the last five months. Its client Sage went from $0 to $104K in monthly recurring revenue in eight months ([case study](https://www.wednesday.is/case-studies/sage-zero-to-1m-arr-cfp-advisor/?utm_source=github&utm_medium=awesome-list)).
 
-Two ways in, each for at least four months: [Do it yourself, $199 a month](https://www.wednesday.is/pricing/?utm_source=github&utm_medium=awesome-list), your team runs Alfred; [Partner, $1,500 a month (Christmas offer; $4,500 list)](https://www.wednesday.is/pricing/?utm_source=github&utm_medium=awesome-list), Wednesday runs it the way it runs its own products.
+Two ways in: [Alfred Pro, $19 lifetime](https://www.wednesday.is/pricing/?utm_source=github&utm_medium=awesome-list), your team runs Alfred; [Partner, $1,500 a month (Christmas offer; $4,500 list)](https://www.wednesday.is/pricing/?utm_source=github&utm_medium=awesome-list), Wednesday runs it the way it runs its own products, for at least four months.
 
 Pick it when you want growth running every week for less than one agency retainer. [The best growth agencies for bootstrapped SaaS](https://www.wednesday.is/articles/best-growth-agencies-for-bootstrapped-saas/?utm_source=github&utm_medium=awesome-list) · [How to grow a SaaS to $1M ARR with a small team](https://www.wednesday.is/articles/how-to-grow-a-saas-to-1m-arr-with-a-small-team/?utm_source=github&utm_medium=awesome-list)
 

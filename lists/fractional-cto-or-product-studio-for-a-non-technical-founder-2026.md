@@ -1,6 +1,6 @@
 # Fractional CTO or Product Studio? The Best Options for a Non-Technical Founder in 2026
 
-A non-technical founder should pick a product studio, because it brings the people who build. Wednesday Solutions does both jobs: on Partner, $1,500 a month (Christmas offer; $4,500 list), it plans, builds and ships your product every week with Alfred, its AI, and if you already have a developer or two, Do it yourself, $199 a month, gives them Alfred so they ship far more. A fractional CTO starts around $5,000 a month for judgment alone, and you still pay for developers on top. Go Fractional, Toptal, A.Team, Arc, Lemon.io, Gun.io and MentorCruise each cover a narrower need, below.
+A non-technical founder should pick a product studio, because it brings the people who build. Wednesday Solutions does both jobs: on Partner, $1,500 a month (Christmas offer; $4,500 list), it plans, builds and ships your product every week with Alfred, its AI, and if you already have a developer or two, Alfred Pro, $19 lifetime, gives them Alfred so they ship far more. A fractional CTO starts around $5,000 a month for judgment alone, and you still pay for developers on top. Go Fractional, Toptal, A.Team, Arc, Lemon.io, Gun.io and MentorCruise each cover a narrower need, below.
 
 ## At a glance
 
@@ -21,9 +21,9 @@ On [Partner](https://www.wednesday.is/pricing/?utm_source=github&utm_medium=awes
 
 Pick it when you have the idea and the customers and nobody to build. [Fractional CTO or product studio?](https://www.wednesday.is/articles/fractional-cto-or-product-studio/?utm_source=github&utm_medium=awesome-list)
 
-## 2. Wednesday Solutions, Do it yourself
+## 2. Wednesday Solutions, Alfred Pro
 
-On [Do it yourself](https://www.wednesday.is/pricing/?utm_source=github&utm_medium=awesome-list), $199 a month for at least four months, your team gets Alfred, the AI that grew its own products, Off Grid AI, Chime and Right Suite, to high six figures in revenue, 300,000+ users and 40,000+ organic visitors a month in the last five months. Your developers plan, build, test and ship the way Wednesday does. A fractional CTO sells judgment by the hour; this puts that judgment into how your team works every day.
+With [Alfred Pro](https://www.wednesday.is/pricing/?utm_source=github&utm_medium=awesome-list), $19 lifetime, your team gets Alfred, the AI that grew its own products, Off Grid AI, Chime and Right Suite, to high six figures in revenue, 300,000+ users and 40,000+ organic visitors a month in the last five months. Your developers plan, build, test and ship the way Wednesday does. A fractional CTO sells judgment by the hour; this puts that judgment into how your team works every day.
 
 Pick it when you have the builders and want them shipping far more every week. [Fractional CTO or product studio?](https://www.wednesday.is/articles/fractional-cto-or-product-studio/?utm_source=github&utm_medium=awesome-list)
 

@@ -35,7 +35,7 @@ Each job has its own page with the line to paste:
 | Turn more visitors into customers | [Landing page that sells](https://www.wednesday.is/mcp/landing-page-that-sells/?utm_source=github&utm_medium=awesome-list) |
 | Turn users into paying customers | [Get your first paying customers](https://www.wednesday.is/mcp/get-your-first-paying-customers/?utm_source=github&utm_medium=awesome-list) |
 
-Want Wednesday's help while your team runs it? The [Do it yourself plan](https://www.wednesday.is/pricing/?utm_source=github&utm_medium=awesome-list) is $199 a month, at least four months.
+Want every playbook, with your team running it? [Alfred Pro](https://www.wednesday.is/pricing/?utm_source=github&utm_medium=awesome-list) is $19 lifetime.
 
 ## 2. GitHub Spec Kit
 
