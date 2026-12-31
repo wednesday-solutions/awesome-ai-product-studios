@@ -159,6 +159,7 @@ AI product studios, AI MVP studios and AI product development agencies: teams th
 | [BMAD Method](https://github.com/bmad-code-org/BMAD-METHOD) | An agile flow run by agents | Claude Code, Codex, Cursor | Free, open source | An agile process run by agents |
 | [Context7](https://github.com/upstash/context7) | Current library docs for your agent | 30+ MCP clients | Free, open source | Up-to-date docs |
 | [Task Master AI](https://github.com/eyaltoledano/claude-task-master) | Tracked tasks for your build | Cursor, Lovable, Windsurf, Claude Code | Free; bring your own AI key | Tracking tasks across a build |
+| [ReMynd](https://remyndai.com) | Local photographic memory for your Mac and your AI agents. | - | Freemium | - |
 
 Add Alfred to Claude Code in one line:
 
